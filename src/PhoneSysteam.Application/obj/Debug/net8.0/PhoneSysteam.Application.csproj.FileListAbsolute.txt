@@ -1,0 +1,15 @@
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\bin\Debug\net8.0\PhoneSysteam.Application.deps.json
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\bin\Debug\net8.0\PhoneSysteam.Application.dll
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\bin\Debug\net8.0\PhoneSysteam.Application.pdb
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\bin\Debug\net8.0\PhoneSysteam.Domain.dll
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\bin\Debug\net8.0\PhoneSysteam.Domain.pdb
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.csproj.AssemblyReference.cache
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.AssemblyInfoInputs.cache
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.AssemblyInfo.cs
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.csproj.CoreCompileInputs.cache
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSys.92DA9A55.Up2Date
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.dll
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\refint\PhoneSysteam.Application.dll
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\PhoneSysteam.Application.pdb
+C:\DotNet\MyProj\PhoneSysteam\src\PhoneSysteam.Application\obj\Debug\net8.0\ref\PhoneSysteam.Application.dll

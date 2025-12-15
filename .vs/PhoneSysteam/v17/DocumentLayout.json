@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DotNet\\MyProj\\PhoneSysteam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3EDAD8F-B320-4553-A763-258AD74C0AC8}|src\\PhoneSysteam.Api\\PhoneSysteam.Api.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.api\\endpoints\\userendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3EDAD8F-B320-4553-A763-258AD74C0AC8}|src\\PhoneSysteam.Api\\PhoneSysteam.Api.csproj|solutionrelative:src\\phonesysteam.api\\endpoints\\userendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|solutionrelative:src\\phonesysteam.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.application\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|solutionrelative:src\\phonesysteam.application\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0695C7F2-715D-40F6-81B9-DA10F0233A5E}|src\\PhoneSysteam.Infrastructure\\PhoneSysteam.Infrastructure.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0695C7F2-715D-40F6-81B9-DA10F0233A5E}|src\\PhoneSysteam.Infrastructure\\PhoneSysteam.Infrastructure.csproj|solutionrelative:src\\phonesysteam.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.application\\dtos\\phonedtos\\phoneresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8758F9B-E10A-4FBB-9EC8-0AC6B9113C81}|src\\PhoneSysteam.Application\\PhoneSysteam.Application.csproj|solutionrelative:src\\phonesysteam.application\\dtos\\phonedtos\\phoneresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A4C871-1925-4DE0-96A4-32C121A75056}|src\\PhoneSysteam.Domain\\PhoneSysteam.Domain.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A4C871-1925-4DE0-96A4-32C121A75056}|src\\PhoneSysteam.Domain\\PhoneSysteam.Domain.csproj|solutionrelative:src\\phonesysteam.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3EDAD8F-B320-4553-A763-258AD74C0AC8}|src\\PhoneSysteam.Api\\PhoneSysteam.Api.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.api\\endpoints\\phoneendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3EDAD8F-B320-4553-A763-258AD74C0AC8}|src\\PhoneSysteam.Api\\PhoneSysteam.Api.csproj|solutionrelative:src\\phonesysteam.api\\endpoints\\phoneendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0695C7F2-715D-40F6-81B9-DA10F0233A5E}|src\\PhoneSysteam.Infrastructure\\PhoneSysteam.Infrastructure.csproj|c:\\dotnet\\myproj\\phonesysteam\\src\\phonesysteam.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0695C7F2-715D-40F6-81B9-DA10F0233A5E}|src\\PhoneSysteam.Infrastructure\\PhoneSysteam.Infrastructure.csproj|solutionrelative:src\\phonesysteam.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhoneResponseDto.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\DTOs\\PhoneDtos\\PhoneResponseDto.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Application\\DTOs\\PhoneDtos\\PhoneResponseDto.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\DTOs\\PhoneDtos\\PhoneResponseDto.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Application\\DTOs\\PhoneDtos\\PhoneResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:03:52.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:58:28.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Application\\Services\\IUserService.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Application\\Services\\IUserService.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Application\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:59:00.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwDwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:39:28.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:40:47.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserEndpoints.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Api\\Endpoints\\UserEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Api\\Endpoints\\UserEndpoints.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Api\\Endpoints\\UserEndpoints.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Api\\Endpoints\\UserEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:22:10.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PhoneEndpoints.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Api\\Endpoints\\PhoneEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Api\\Endpoints\\PhoneEndpoints.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Api\\Endpoints\\PhoneEndpoints.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Api\\Endpoints\\PhoneEndpoints.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:31:57.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\PhoneSysteam.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\DotNet\\MyProj\\PhoneSysteam\\src\\PhoneSysteam.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\PhoneSysteam.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:08:27.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
